@@ -13,7 +13,7 @@ Download the latest release of python, at this time 3.10.2, using the exe that y
 
 Then, download the latest zip, by going to releases, latest, zip and downloading it. Or if you prefer, 
 
-```git clone https://github.com/micziz/SimX```
+```git clone https://github.com/micziz/SimXV2.git```
 
 (**Note! the latest commit may have some unknown bugs that we do not know of, so please use at your own risk.**)
 
@@ -33,7 +33,7 @@ And enjoy!
 (for inpatient peapole, requires brew: 
 
 ```
-brew install python@3.10 && git clone https://github.com/micziz/SimX && pip3 install -r requirements.txt && cd src && python3 main.py
+brew install python@3.10 && git clone https://github.com/micziz/SimXV2.git && pip3 install -r requirements.txt && cd src && python3 main.py
 ```
 
 )
@@ -41,11 +41,12 @@ brew install python@3.10 && git clone https://github.com/micziz/SimX && pip3 ins
 Download the latest release of python, at this time 3.10.2, using the pkg that you can download [here](https://www.python.org/downloads/), or Brew/MacPorts using this command 
 
 ```brew install python@3.10```
+
 ```sudo port install python310``` 
 
 Then, download the latest zip, by going to releases, latest, zip and downloading it. Or if you prefer, 
 
-```git clone https://github.com/micziz/SimX```
+```git clone https://github.com/micziz/SimXV2.git```
 
 (**Note! the latest commit may have some unknown bugs that we do not know of, so please use at your own risk.**)
 
@@ -60,7 +61,7 @@ And enjoy!
 
 ### Linux
 
-Download the latest release of python, at this time 3.10.2, using your system package manager.
+Download the latest release of python, at this time 3.10.4, using your system package manager.
 
 
 Debian, ubuntu and based:
@@ -77,14 +78,12 @@ sudo dnf install python3
 Arch and based:
 
 ```
-sudo pacman install python39
+sudo pacman -S python 3.10.4-1
 ```
-
-(**Arch does not support python3.10!**)
 
 Then, download the latest zip, by going to releases, latest, zip and downloading it. Or if you prefer, 
 
-```git clone https://github.com/micziz/SimX```
+```git clone https://github.com/micziz/SimXV2.git```
 
 (**Note! the latest commit may have some unknown bugs that we do not know of, so please use at your own risk.**)
 
